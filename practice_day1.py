@@ -1,0 +1,6 @@
+print("i am ishika")
+print(35+8)
+print(15*8)
+print(type(100))
+print(type("python"))
+print(type([10,20,30]))
